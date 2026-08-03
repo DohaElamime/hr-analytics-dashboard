@@ -1,0 +1,189 @@
+/*
+==========================================
+HR Analytics Dashboard
+Custom CSS
+Author : Doha Elamime
+==========================================
+*/
+
+/* ========================================
+Main Page
+======================================== */
+
+.main{
+
+    background-color:#F8FAFC;
+
+}
+
+/* ========================================
+Sidebar
+======================================== */
+
+section[data-testid="stSidebar"]{
+
+    background:#1E3A8A;
+
+    color:white;
+
+}
+
+/* Sidebar Title */
+
+section[data-testid="stSidebar"] h1{
+
+    color:white;
+
+}
+
+/* Sidebar Text */
+
+section[data-testid="stSidebar"] p{
+
+    color:white;
+
+}
+
+/* ========================================
+Titles
+======================================== */
+
+h1{
+
+    color:#1E3A8A;
+
+    font-weight:700;
+
+}
+
+h2{
+
+    color:#2563EB;
+
+}
+
+h3{
+
+    color:#2563EB;
+
+}
+
+/* ========================================
+Metrics
+======================================== */
+
+div[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:15px;
+
+    border:1px solid #E5E7EB;
+
+    box-shadow:0px 2px 8px rgba(0,0,0,0.08);
+
+}
+
+/* ========================================
+Buttons
+======================================== */
+
+.stButton>button{
+
+    background:#2563EB;
+
+    color:white;
+
+    border-radius:8px;
+
+    border:none;
+
+    padding:10px;
+
+    font-weight:bold;
+
+}
+
+.stButton>button:hover{
+
+    background:#1D4ED8;
+
+}
+
+/* ========================================
+Download Button
+======================================== */
+
+.stDownloadButton>button{
+
+    background:#10B981;
+
+    color:white;
+
+    border-radius:8px;
+
+    border:none;
+
+}
+
+.stDownloadButton>button:hover{
+
+    background:#059669;
+
+}
+
+/* ========================================
+DataFrame
+======================================== */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:10px;
+
+    border:1px solid #E5E7EB;
+
+}
+
+/* ========================================
+Info
+======================================== */
+
+.stAlert{
+
+    border-radius:10px;
+
+}
+
+/* ========================================
+Divider
+======================================== */
+
+hr{
+
+    margin-top:30px;
+
+    margin-bottom:30px;
+
+}
+
+/* ========================================
+Footer
+======================================== */
+
+footer{
+
+    visibility:hidden;
+
+}
+
+/* ========================================
+Header
+======================================== */
+
+header{
+
+    visibility:hidden;
+
+}
